@@ -1672,7 +1672,7 @@ private fun EthernetSettingsAutomationTab(
                     }
                     Button(
                         onClick = {
-                            val ok = app.importSettingsJson(jsonDraft)
+                            val ok = app.importSettingsJson(jsonDraft).isSuccess
                             val msg = if (ok) R.string.msg_json_imported else R.string.msg_json_invalid
                             Toast.makeText(context, context.getString(msg), Toast.LENGTH_SHORT).show()
                             if (ok) {
