@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer RJ45 Ethernet Socket Frame -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M26,28C26,25.8 27.8,24 30,24H74C76.2,24 78,25.8 78,28V60C78,62.2 76.2,64 74,64H62V70H42V64H30C27.8,64 26,62.2 26,60V28Z" />
+
+    <!-- Inner RJ45 Cavity -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M32,30H72V54H58V60H46V54H32V30Z" />
+
+    <!-- Gold RJ45 Contact Pins -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M36,32h3v10h-3zM41,32h3v10h-3zM46,32h3v10h-3zM51,32h3v10h-3zM56,32h3v10h-3zM61,32h3v10h-3zM66,32h3v10h-3z" />
+
+    <!-- Forwarding Arrow Left -->
+    <path
+        android:fillColor="#00897B"
+        android:pathData="M26,75H50V71L57,77L50,83V79H26V75Z" />
+
+    <!-- WireGuard VPN Shield Badge in bottom-right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,54L85,59V68C85,76.5 79.8,83.2 73,86C66.2,83.2 61,76.5 61,68V59L73,54Z" />
+    <path
+        android:fillColor="#00695C"
+        android:pathData="M73,56L83,60.2V68C83,75.1 78.7,80.9 73,83.5C67.3,80.9 63,75.1 63,68V60.2L73,56Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71.2,74.2L67.4,70.4L69.2,68.6L71.2,70.6L76.8,65L78.6,66.8L71.2,74.2Z" />
+</vector>

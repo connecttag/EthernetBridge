@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جسر الإيثرنت</string>
+    <string name="app_subtitle">توصيل ونقل شبكة الإيثرنت مع دعم نفق WireGuard الاختياري</string>
+    <string name="flavor_badge_direct">اتصال مباشر</string>
+    <string name="flavor_badge_wireguard">مدعوم بـ WIREGUARD</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_dashboard">لوحة التحكم</string>
+    <string name="tab_rules">القواعد (%1$d)</string>
+    <string name="tab_wireguard">WireGuard</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <!-- Hero Status Banner & Actions -->
+    <string name="bridge_state_active">الجسر يعمل الآن</string>
+    <string name="bridge_state_stopped">الجسر متوقف</string>
+    <string name="notif_channel_name">خدمة جسر الإيثرنت</string>
+    <string name="notif_title_running">جسر الإيثرنت نشط</string>
+    <string name="notif_text_status">الإيثرنت: %1$s | القواعد: %2$d | VPN: %3$s</string>
+    <string name="action_start_bridge">تشغيل الجسر</string>
+    <string name="action_stop_bridge">إيقاف الجسر</string>
+    <string name="action_restart_bridge">إعادة تشغيل</string>
+
+    <!-- KPI Metrics -->
+    <string name="kpi_relay_rx">وارد النقل (RX)</string>
+    <string name="kpi_relay_tx">صادر النقل (TX)</string>
+    <string name="kpi_bytes_value">%1$d بايت</string>
+    <string name="kpi_active_sessions">الجلسات النشطة</string>
+    <string name="kpi_sessions_value">%1$d جلسة</string>
+    <string name="kpi_active_rules">منافذ الاستماع الجاهزة</string>
+    <string name="kpi_rules_value">%1$d من %2$d نشطة</string>
+
+    <!-- Ethernet Interface Card -->
+    <string name="section_eth_interface">منفذ الإيثرنت (RJ45 / USB-LAN)</string>
+    <string name="eth_refresh">تحديث</string>
+    <string name="eth_status_connected">متصل (%1$s)</string>
+    <string name="eth_status_disconnected">لم يتم اكتشاف محول أو كابل إيثرنت</string>
+    <string name="eth_ip_addresses">عنوان IPv4 المحلي / القناع: %1$s</string>
+    <string name="eth_gateway">البوابة (Gateway): %1$s</string>
+    <string name="eth_mac">عنوان MAC الفيزيائي: %1$s</string>
+    <string name="eth_none_placeholder">—</string>
+
+    <!-- VPN / WireGuard Mode Selection -->
+    <string name="section_vpn_mode">وضع الاتصال (WireGuard)</string>
+    <string name="mode_without_wireguard">بدون WireGuard (نقل شبكي مباشر)</string>
+    <string name="mode_with_wireguard">مع تشغيل نفق WireGuard</string>
+    <string name="vpn_status_label">حالة النفق: %1$s</string>
+    <string name="vpn_status_disabled">معطل (الوضع المباشر)</string>
+    <string name="vpn_status_down">غير متصل</string>
+    <string name="vpn_status_starting">جارٍ الاتصال…</string>
+    <string name="vpn_status_up">متصل (النفق نشط)</string>
+    <string name="vpn_status_failed">فشل (%1$s)</string>
+    <string name="vpn_config_hint">الصق إعدادات WireGuard بصيغة [Interface] و [Peer] (.conf)</string>
+    <string name="vpn_import_conf">استيراد ملف .conf</string>
+    <string name="vpn_generate_keys">توليد زوج مفاتيح</string>
+    <string name="vpn_save_config">حفظ إعدادات النفق</string>
+    <string name="vpn_connect_now">تشغيل النفق</string>
+    <string name="vpn_disconnect_now">إيقاف النفق</string>
+    <string name="vpn_generated_pubkey">المفتاح العام: %1$s</string>
+    <string name="vpn_stats_format">بيانات VPN — استلام: %1$d ك.ب | إرسال: %2$d ك.ب</string>
+
+    <!-- Forwarding & Relay Engine -->
+    <string name="section_forwarding_rules">قواعد توجيه ونقل منافذ الإيثرنت</string>
+    <string name="section_add_rule">إضافة قاعدة توجيه منفذ جديدة</string>
+    <string name="field_rule_name">اسم القاعدة</string>
+    <string name="field_protocol_tcp">TCP</string>
+    <string name="field_protocol_udp">UDP</string>
+    <string name="field_listen_port">منفذ الاستماع (الهاتف / VPN)</string>
+    <string name="field_target_ip">عنوان الجهاز أو اسم المضيف</string>
+    <string name="field_target_port">منفذ الجهاز الهدف</string>
+    <string name="field_bind_to_ethernet">توجيه الاتصال الصادر عبر الإيثرنت</string>
+    <string name="rule_bound_eth0">مسار الإيثرنت</string>
+    <string name="rule_bound_any">توجيه عام</string>
+    <string name="action_add_rule">إضافة قاعدة نقل</string>
+    <string name="action_delete_rule">حذف</string>
+    <string name="rule_summary_format">%1$s [%2$s] :%3$d ➔ %4$s:%5$d</string>
+    <string name="rule_route_detail">:%1$d ➔ %2$s:%3$d</string>
+    <string name="default_rule_name_format">%1$s-%2$d</string>
+    <string name="rules_empty">لا توجد قواعد توجيه مضافة حالياً. أضف قاعدة أدناه لتوجيه المنافذ نحو أجهزة الإيثرنت.</string>
+
+    <!-- Flexible Automation & Settings Tab -->
+    <string name="section_automation">التشغيل التلقائي والأتمتة الذكية</string>
+    <string name="section_automation_desc">تحكم بمرونة في متى يبدأ جسر الإيثرنت أو يعيد الربط أو يتوقف تلقائياً</string>
+    <string name="field_auto_start_boot">تشغيل الجسر تلقائياً عند إقلاع النظام</string>
+    <string name="setting_auto_start_boot_desc">بدء خدمة جسر الإيثرنت في الخلفية تلقائياً فور تشغيل الهاتف</string>
+    <string name="setting_auto_start_launch">التشغيل التلقائي فور فتح التطبيق</string>
+    <string name="setting_auto_start_launch_desc">بدء تشغيل قواعد النقل مباشرة بمجرد فتح واجهة التطبيق</string>
+    <string name="setting_auto_start_eth_link">إعادة الربط التلقائي عند توصيل كابل الإيثرنت</string>
+    <string name="setting_auto_start_eth_link_desc">تحديث وربط مقابس التوجيه تلقائياً فور اتصال منفذ eth0</string>
+    <string name="setting_pause_on_eth_drop">إيقاف النقل مؤقتاً عند فصل كابل الإيثرنت</string>
+    <string name="setting_pause_on_eth_drop_desc">تعليق المقابس النشطة تلقائياً في حال انقطاع كابل RJ45</string>
+    <string name="setting_auto_connect_wg">تشغيل نفق WireGuard تلقائياً مع الجسر</string>
+    <string name="setting_auto_connect_wg_desc">رفع نفق الـ VPN تلقائياً عند بدء الجسر في وضع WireGuard</string>
+
+    <!-- Root L3 Subnet NAT & Network Tuning -->
+    <string name="section_advanced_routing">التوجيه المتقدم وضبط الشبكة والطاقة</string>
+    <string name="field_enable_root_nat">تفعيل التوجيه الشبكي الكامل L3 NAT (يتطلب Root)</string>
+    <string name="field_enable_root_nat_desc">توجيه حزم IPv4 الكامل عبر iptables MASQUERADE لواجهة eth0</string>
+    <string name="root_nat_status">حالة توجيه L3 NAT: %1$s</string>
+    <string name="root_nat_active">نشط (%1$s)</string>
+    <string name="root_nat_route_summary">%1$s ➔ WAN/VPN</string>
+    <string name="root_nat_inactive">غير مفعل (يعمل بوضع نقل المقابس بدون Root)</string>
+    <string name="setting_connect_timeout">مهلة الاتصال بالجهاز الهدف على الإيثرنت (ثانية)</string>
+    <string name="setting_buffer_size">حجم مخزن النقل المؤقت للمقابس (Buffer)</string>
+    <string name="setting_tcp_nodelay">وضع الاستجابة الفورية لتوجيه TCP (TCP_NODELAY)</string>
+    <string name="setting_tcp_nodelay_desc">تعطيل التجميع المؤقت لضمان أقل زمن تأخير لبيانات التحكم والفيديو</string>
+    <string name="setting_keep_cpu_awake">منع خمول المعالج في الخلفية (WakeLock)</string>
+    <string name="setting_keep_cpu_awake_desc">الحفاظ على نشاط المعالج لضمان استمرار نقل الإيثرنت أثناء قفل الشاشة</string>
+    <string name="setting_keep_screen_on">إبقاء الشاشة مضاءة أثناء فتح التطبيق</string>
+    <string name="setting_keep_screen_on_desc">منع انطفاء الشاشة أثناء مراقبة حالة منفذ الإيثرنت والجلسات</string>
+
+    <string name="section_appearance_system">الهوية البصرية والنظام</string>
+    <string name="setting_theme_mode">نمط مظهر الواجهة</string>
+    <string name="theme_dark">الداكن التكتيكي</string>
+    <string name="theme_light">الفاتح النقي</string>
+    <string name="theme_system">تلقائي حسب النظام</string>
+    <string name="setting_max_logs">الحد الأقصى لأسطر السجل المحفوظة</string>
+    <string name="action_reset_defaults">إعادة ضبط جميع الإعدادات للافتراضي</string>
+    <string name="msg_settings_reset">تمت استعادة الإعدادات الافتراضية</string>
+    <string name="unit_seconds_format">%1$d ث</string>
+    <string name="unit_bytes_format">%1$d بايت</string>
+    <string name="unit_lines_format">%1$d سطر</string>
+
+    <!-- Diagnostics -->
+    <string name="section_diagnostics">عدادات البيانات وسجل النشاط الحي</string>
+    <string name="stats_relay_bytes">النقل — استلام: %1$d بايت | إرسال: %2$d بايت | الجلسات النشطة: %3$d</string>
+    <string name="clear_logs">مسح السجل</string>
+    <string name="log_empty">لا توجد أحداث نقل مسجلة بعد.</string>
+    <string name="log_rule_started">%1$s [%2$s] :%3$d ➔ %4$s:%5$d</string>
+    <string name="log_static_ip_ready">عنوان الإيثرنت جاهز: %1$s</string>
+    <string name="log_static_ip_failed">تعذر ضبط IP ثابت تلقائي للإيثرنت: %1$s</string>
+    <string name="log_rule_bind_error">فشل فتح منفذ الاستماع :%2$d للقاعدة %1$s (%3$s)</string>
+    <string name="log_rule_connect_error">تعذر اتصال القاعدة [%1$s] بالهدف %2$s:%3$d (%4$s)</string>
+    <string name="eth_wifi_lan_ip">عنوان الهاتف على الـ Wi-Fi / الشبكة: %1$s</string>
+    <string name="eth_wg_tunnel_ip">عنوان الهاتف في نفق WireGuard: %1$s</string>
+    <string name="eth_static_ip_status">حالة إعداد عنوان الإيثرنت: %1$s</string>
+    <string name="action_grant_write_settings">منح صلاحية تعديل الإعدادات (لتهيئة IP الإيثرنت المباشر)</string>
+    <string name="action_apply_static_ip">تطبيق ملف عناوين الإيثرنت</string>
+    <string name="setting_auto_static_ip">تعيين IP ثابت للإيثرنت تلقائياً (عند التوصيل المباشر بدون راوتر)</string>
+    <string name="setting_auto_static_ip_desc">إعطاء منفذ الإيثرنت في الهاتف عنوان IP تلقائياً على نفس شبكة الكاميرا/الجهاز المتصل مباشرة</string>
+    <string name="rule_endpoint_hint">عنوان الاتصال: %1$s</string>
+    <string name="action_test_target">فحص الهدف</string>
+    <string name="msg_target_reachable">الهدف %1$s:%2$d يقبل اتصال TCP</string>
+    <string name="msg_target_unreachable">لم ينجح اتصال TCP بالهدف %1$s:%2$d</string>
+    <string name="preset_section_label">قوالب خدمات عامة — جميع العناوين والمنافذ قابلة للتعديل:</string>
+    <string name="preset_rtsp">بث RTSP (8554 ➔ 554)</string>
+    <string name="preset_http">خدمة HTTP (8080 ➔ 80)</string>
+    <string name="preset_https">خدمة HTTPS (8443 ➔ 443)</string>
+    <string name="preset_ssh">خدمة SSH (2222 ➔ 22)</string>
+    <string name="preset_dns">خدمة DNS / UDP (1053 ➔ 53)</string>
+    <string name="preset_modbus">خدمة Modbus TCP (1502 ➔ 502)</string>
+    <string name="msg_settings_saved">تم تحديث الإعدادات</string>
+    <string name="msg_wg_saved">تم حفظ إعدادات WireGuard</string>
+    <string name="msg_wg_invalid">إعدادات WireGuard غير صالحة</string>
+    <string name="msg_vpn_permission_denied">تم رفض صلاحية الـ VPN من قبل المستخدم</string>
+    <string name="generic_bridge_description">نقل TCP وUDP للراوترات والحواسيب والمتحكمات والحساسات وأجهزة الإيثرنت الأخرى. لا يتطلب الجسر اسم مستخدم أو كلمة مرور للجهاز؛ تتواصل التطبيقات ببروتوكولاتها الأصلية. يتطلب توجيه IP الكامل صلاحية روت، ولا تنقل قواعد المنافذ رسائل الاكتشاف العامة.</string>
+    <string name="bridge_waiting_ethernet">بانتظار محول إيثرنت. تُربط قواعد الإيثرنت عند عودة الاتصال.</string>
+    <string name="section_ethernet_address">إعداد عناوين شبكة الإيثرنت</string>
+    <string name="address_mode_system">أندرويد / DHCP</string>
+    <string name="address_mode_automatic">محلي تلقائي</string>
+    <string name="address_mode_manual">محلي يدوي</string>
+    <string name="address_system_hint">استخدام إعدادات إيثرنت الحالية في أندرويد، بما يشمل عنوان DHCP أو العنوان الثابت والبوابة وDNS. تُعدّل هذه القيم من إعدادات الشبكة في النظام.</string>
+    <string name="address_automatic_hint">الحفاظ على أي عنوان معيّن بالفعل. عند غياب IPv4 فقط، تُنشأ شبكة محلية /24 باستخدام عنوان الجهاز أدناه أو أول قاعدة إيثرنت مفعّلة.</string>
+    <string name="address_manual_hint">إنشاء شبكة كابل محلية دون تغيير اتصال Wi-Fi أو بيانات الهاتف. يجب أن يختلف عنوان الهاتف عن الجهاز وأن يكونا ضمن الشبكة نفسها.</string>
+    <string name="field_ethernet_peer">عنوان IPv4 للجهاز (اختياري في الوضع التلقائي)</string>
+    <string name="field_ethernet_local">عنوان IPv4 لإيثرنت الهاتف</string>
+    <string name="field_ethernet_prefix">طول بادئة الشبكة (1–30)</string>
+    <string name="msg_static_profile_invalid">أدخل عنوانين مختلفين للأجهزة ضمن الشبكة نفسها وبادئة صالحة. لا يمكن استخدام عنوان الشبكة أو البث العام كعنوان جهاز.</string>
+    <string name="action_save_network_profile">حفظ وتطبيق إعداد الشبكة</string>
+    <string name="action_system_network_settings">فتح إعدادات الشبكة في أندرويد</string>
+    <string name="action_edit_rule">تعديل</string>
+    <string name="action_save_rule">حفظ تعديل القاعدة</string>
+    <string name="msg_udp_test_hint">لا توجد مصافحة اتصال في UDP. يُتحقق منه بعميل الخدمة واستقبال ردود فعلية؛ فحص TCP لا يثبت عمل خدمة UDP.</string>
+    <string name="log_rule_invalid">لم تُشغّل القاعدة [%1$s] لوجود عنوان أو منفذ غير صالح.</string>
+    <string name="log_rule_waiting_ethernet">القاعدة [%1$s] بانتظار اتصال إيثرنت.</string>
+    <string name="log_udp_error">قاعدة UDP [%1$s]: %2$s</string>
+    <string name="field_enable_userspace_proxy">بوابة التوجيه المباشر بدون روت (SOCKS5 / HTTP / Auto-PAC)</string>
+    <string name="field_enable_userspace_proxy_desc">تتيح لجميع الأجهزة ضمن شبكة WireGuard أو الشبكة المحلية فتح عناوين الإيثرنت مباشرةً (مثل http://192.168.1.64) بدون روت عبر وكيل SOCKS5/HTTP وملف Auto-PAC المدمج.</string>
+    <string name="field_userspace_proxy_allow_all">السماح بالوصول لجميع الأجهزة على شبكة الإيثرنت</string>
+    <string name="field_userspace_proxy_allow_all_desc">يسمح لأقران WireGuard بالوصول إلى أي عنوان IP وأي منفذ متصل بسلك الإيثرنت بمرونة كاملة (أوقف الخيار لحصر الوصول في عناوين القواعد فقط).</string>
+    <string name="field_userspace_proxy_port">منفذ بوابة التوجيه بدون روت</string>
+    <string name="userspace_proxy_status_active">نشطة على المنفذ :%1$d (SOCKS5 + HTTP + PAC)</string>
+    <string name="userspace_proxy_status_inactive">متوقفة</string>
+    <string name="userspace_proxy_pac_hint">رابط التوجيه التلقائي Auto-PAC (لفتح http://%3$s مباشرة في المتصفح): http://%1$s:%2$d/proxy.pac</string>
+    <string name="userspace_proxy_socks_hint">عنوان الوكيل الشامل SOCKS5 / HTTP (لكل المنافذ وبث RTSP): %1$s:%2$d</string>
+    <string name="userspace_proxy_direct_hint">الرابط المباشر بدون إعداد وكيل: http://%1$s:%2$d/ip/%3$s/</string>
+    <string name="log_userspace_proxy_started">[بوابة بدون روت] تعمل الآن على المنفذ :%1$d (SOCKS5 / HTTP / Auto-PAC ⟵ eth0)</string>
+    <string name="log_userspace_proxy_failed">[بوابة بدون روت] تعذر فتح المنفذ :%1$d (%2$s)</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_edit_wg_config">تحرير / استيراد الإعداد</string>
+    <string name="vpn_config_configured">ملف الإعداد محفوظ (%1$d حرف)</string>
+    <string name="vpn_config_empty">لم يتم ضبط ملف إعداد WireGuard بعد</string>
+    <string name="action_edit_address_profile">تعديل ملف العناوين</string>
+    <string name="log_watchdog_recovered_ip">[المراقب الذاتي] تمت استعادة عنوان IPv4 للإيثرنت تلقائياً: %1$s</string>
+    <string name="log_watchdog_restarting_rules">[المراقب الذاتي] إعادة ربط قواعد الإيثرنت المنتظرة تلقائياً…</string>
+    <string name="action_scan_ethernet_devices">البحث الآلي عن أجهزة الإيثرنت</string>
+    <string name="scan_sheet_title">ماسح أجهزة شبكة الإيثرنت (/24)</string>
+    <string name="scan_sheet_subtitle">فحص الشبكة السلكية لاكتشاف الكاميرات وبث RTSP وواجهات الويب والمتحكمات…</string>
+    <string name="scan_in_progress">جارٍ فحص شبكة الإيثرنت… يرجى الانتظار (5–6 ثوانٍ)</string>
+    <string name="scan_empty_result">لم يتم العثور على أجهزة ترد على المنافذ القياسية في نطاق الإيثرنت الحالي.</string>
+    <string name="scan_device_ports_format">المنافذ المفتوحة: %1$s</string>
+    <string name="action_apply_discovered_device">إعداد القواعد تلقائياً</string>
+    <string name="action_rescan">إعادة الفحص</string>
+    <string name="msg_device_rules_applied">تم إعداد قواعد التوجيه وعنوان الشبكة للجهاز %1$s تلقائياً</string>
+    <string name="action_copy">نسخ</string>
+    <string name="msg_copied_clipboard">تم النسخ إلى الحافظة</string>
+    <string name="setting_connection_watchdog">المراقب الذاتي للاتصال (إصلاح تلقائي للرابط والمقابس)</string>
+    <string name="setting_connection_watchdog_desc">فحص دوري لعنوان الإيثرنت وإعادة ربط القواعد المنتظرة تلقائياً عند أي انقطاع</string>
+    <string name="action_backup_restore_json">تصدير / استيراد ملف الإعداد الكامل (JSON)</string>
+    <string name="backup_sheet_title">نسخ احتياطي واستعادة شاملة للإعدادات (JSON)</string>
+    <string name="backup_sheet_desc">انسخ كود JSON للاحتفاظ بنسخة احتياطية شاملة للقواعد والعناوين والإعدادات، أو الصق ملفاً لاستعادته فوراً.</string>
+    <string name="action_copy_json">نسخ JSON</string>
+    <string name="action_import_json">استعادة وتطبيق</string>
+    <string name="msg_json_imported">تمت استعادة ملف إعدادات الجسر بنجاح</string>
+    <string name="msg_json_invalid">صيغة ملف JSON غير صالحة</string>
+</resources>

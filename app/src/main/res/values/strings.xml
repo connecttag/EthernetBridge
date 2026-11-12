@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ethernet Bridge</string>
+    <string name="app_subtitle">Universal Ethernet Forwarding &amp; Optional WireGuard Tunnel</string>
+    <string name="flavor_badge_direct">DIRECT</string>
+    <string name="flavor_badge_wireguard">WIREGUARD VPN</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_rules">Rules (%1$d)</string>
+    <string name="tab_wireguard">WireGuard</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Hero Status Banner & Actions -->
+    <string name="bridge_state_active">BRIDGE RUNNING</string>
+    <string name="bridge_state_stopped">BRIDGE STOPPED</string>
+    <string name="notif_channel_name">Ethernet Bridge Service</string>
+    <string name="notif_title_running">Ethernet Bridge Active</string>
+    <string name="notif_text_status">Ethernet: %1$s | Rules: %2$d | VPN: %3$s</string>
+    <string name="action_start_bridge">Start Bridge</string>
+    <string name="action_stop_bridge">Stop Bridge</string>
+    <string name="action_restart_bridge">Restart</string>
+
+    <!-- KPI Metrics -->
+    <string name="kpi_relay_rx">Relay RX</string>
+    <string name="kpi_relay_tx">Relay TX</string>
+    <string name="kpi_bytes_value">%1$d B</string>
+    <string name="kpi_active_sessions">Active Sessions</string>
+    <string name="kpi_sessions_value">%1$d sessions</string>
+    <string name="kpi_active_rules">Listeners ready</string>
+    <string name="kpi_rules_value">%1$d / %2$d active</string>
+
+    <!-- Ethernet Interface Card -->
+    <string name="section_eth_interface">Ethernet Interface (RJ45 / USB-LAN)</string>
+    <string name="eth_refresh">Refresh</string>
+    <string name="eth_status_connected">Connected (%1$s)</string>
+    <string name="eth_status_disconnected">No Ethernet Adapter / Cable Detected</string>
+    <string name="eth_ip_addresses">Local IPv4 / Subnet: %1$s</string>
+    <string name="eth_gateway">Gateway: %1$s</string>
+    <string name="eth_mac">Hardware MAC: %1$s</string>
+    <string name="eth_none_placeholder">—</string>
+
+    <!-- VPN / WireGuard Mode Selection -->
+    <string name="section_vpn_mode">Connection Mode (WireGuard)</string>
+    <string name="mode_without_wireguard">Without WireGuard (Direct LAN/WAN)</string>
+    <string name="mode_with_wireguard">With WireGuard VPN</string>
+    <string name="vpn_status_label">Tunnel Status: %1$s</string>
+    <string name="vpn_status_disabled">Disabled (Direct Mode)</string>
+    <string name="vpn_status_down">Disconnected</string>
+    <string name="vpn_status_starting">Connecting…</string>
+    <string name="vpn_status_up">Connected (Tunnel Up)</string>
+    <string name="vpn_status_failed">Failed (%1$s)</string>
+    <string name="vpn_config_hint">Paste WireGuard [Interface] and [Peer] configuration (.conf)</string>
+    <string name="vpn_import_conf">Import .conf File</string>
+    <string name="vpn_generate_keys">Generate KeyPair</string>
+    <string name="vpn_save_config">Save Tunnel Config</string>
+    <string name="vpn_connect_now">Start Tunnel</string>
+    <string name="vpn_disconnect_now">Stop Tunnel</string>
+    <string name="vpn_generated_pubkey">Public Key: %1$s</string>
+    <string name="vpn_stats_format">VPN RX: %1$d KB | TX: %2$d KB</string>
+
+    <!-- Forwarding & Relay Engine -->
+    <string name="section_forwarding_rules">Ethernet Forwarding &amp; Port Relay</string>
+    <string name="section_add_rule">Add New Port Forwarding Rule</string>
+    <string name="field_rule_name">Rule Name</string>
+    <string name="field_protocol_tcp">TCP</string>
+    <string name="field_protocol_udp">UDP</string>
+    <string name="field_listen_port">Local Listen Port (Phone / VPN)</string>
+    <string name="field_target_ip">Device address or hostname</string>
+    <string name="field_target_port">Target Port</string>
+    <string name="field_bind_to_ethernet">Route outbound through Ethernet</string>
+    <string name="rule_bound_eth0">Ethernet route</string>
+    <string name="rule_bound_any">System Route</string>
+    <string name="action_add_rule">Add Forwarding Rule</string>
+    <string name="action_delete_rule">Remove</string>
+    <string name="rule_summary_format">%1$s [%2$s] :%3$d ➔ %4$s:%5$d</string>
+    <string name="rule_route_detail">:%1$d ➔ %2$s:%3$d</string>
+    <string name="default_rule_name_format">%1$s-%2$d</string>
+    <string name="rules_empty">No forwarding rules configured. Add a rule below to forward traffic to Ethernet devices.</string>
+
+    <!-- Flexible Automation & Settings Tab -->
+    <string name="section_automation">Auto-Start &amp; Lifecycle Automation</string>
+    <string name="section_automation_desc">Configure when the Ethernet bridge starts, rebinds, or pauses automatically</string>
+    <string name="field_auto_start_boot">Auto-Start Bridge on System Boot</string>
+    <string name="setting_auto_start_boot_desc">Launch background service automatically when Android starts</string>
+    <string name="setting_auto_start_launch">Auto-start bridge when app opens</string>
+    <string name="setting_auto_start_launch_desc">Start Ethernet forwarding immediately upon opening the application</string>
+    <string name="setting_auto_start_eth_link">Auto-rebind when Ethernet cable connects</string>
+    <string name="setting_auto_start_eth_link_desc">Automatically refresh and bind relay sockets when eth0 link comes up</string>
+    <string name="setting_pause_on_eth_drop">Pause relay when Ethernet disconnects</string>
+    <string name="setting_pause_on_eth_drop_desc">Temporarily stop active forwarding sockets if the RJ45 cable is unplugged</string>
+    <string name="setting_auto_connect_wg">Auto-start WireGuard tunnel with bridge</string>
+    <string name="setting_auto_connect_wg_desc">Bring up the VPN tunnel automatically when starting in WireGuard mode</string>
+
+    <!-- Root L3 Subnet NAT & Network Tuning -->
+    <string name="section_advanced_routing">Advanced Routing, Network Tuning &amp; Power</string>
+    <string name="field_enable_root_nat">Enable L3 Subnet NAT Masquerade (Requires Root)</string>
+    <string name="field_enable_root_nat_desc">Full IPv4 packet forwarding and iptables MASQUERADE across eth0</string>
+    <string name="root_nat_status">L3 NAT Status: %1$s</string>
+    <string name="root_nat_active">Active (%1$s)</string>
+    <string name="root_nat_route_summary">%1$s ➔ WAN/VPN</string>
+    <string name="root_nat_inactive">Inactive (Using No-Root Socket Relay)</string>
+    <string name="setting_connect_timeout">Target Connect Timeout (Seconds)</string>
+    <string name="setting_buffer_size">Relay Socket Buffer Size (Bytes)</string>
+    <string name="setting_tcp_nodelay">Low-Latency TCP Relay (TCP_NODELAY)</string>
+    <string name="setting_tcp_nodelay_desc">Disable Nagle packet coalescing for real-time control and video streams</string>
+    <string name="setting_keep_cpu_awake">Keep CPU awake in background (WakeLock)</string>
+    <string name="setting_keep_cpu_awake_desc">Prevent Android sleep from throttling Ethernet packet forwarding</string>
+    <string name="setting_keep_screen_on">Keep screen awake while app is open</string>
+    <string name="setting_keep_screen_on_desc">Prevent screen dimming while monitoring Ethernet link and sessions</string>
+
+    <string name="section_appearance_system">Visual Identity &amp; System</string>
+    <string name="setting_theme_mode">Interface Theme Mode</string>
+    <string name="theme_dark">Tactical Dark</string>
+    <string name="theme_light">Clean Light</string>
+    <string name="theme_system">System Default</string>
+    <string name="setting_max_logs">Max Retained Log Entries</string>
+    <string name="action_reset_defaults">Reset All Settings to Defaults</string>
+    <string name="msg_settings_reset">Default settings restored</string>
+    <string name="unit_seconds_format">%1$d s</string>
+    <string name="unit_bytes_format">%1$d B</string>
+    <string name="unit_lines_format">%1$d lines</string>
+
+    <!-- Diagnostics -->
+    <string name="section_diagnostics">Traffic Counters &amp; Activity Console</string>
+    <string name="stats_relay_bytes">Relay RX: %1$d B | TX: %2$d B | Active Sessions: %3$d</string>
+    <string name="clear_logs">Clear Console</string>
+    <string name="log_empty">No relay events recorded yet.</string>
+    <string name="log_rule_started">%1$s [%2$s] :%3$d ➔ %4$s:%5$d</string>
+    <string name="log_static_ip_ready">Ethernet address ready: %1$s</string>
+    <string name="log_static_ip_failed">Static Ethernet IP setup skipped/failed: %1$s</string>
+    <string name="log_rule_bind_error">Failed to bind %1$s on port :%2$d (%3$s)</string>
+    <string name="log_rule_connect_error">Rule [%1$s] failed connecting to %2$s:%3$d (%4$s)</string>
+    <string name="eth_wifi_lan_ip">Phone Wi-Fi / LAN IP: %1$s</string>
+    <string name="eth_wg_tunnel_ip">WireGuard Tunnel IP: %1$s</string>
+    <string name="eth_static_ip_status">Ethernet addressing status: %1$s</string>
+    <string name="action_grant_write_settings">Grant System Settings Permission (Direct Static IP)</string>
+    <string name="action_apply_static_ip">Apply Ethernet address profile</string>
+    <string name="setting_auto_static_ip">Auto-Configure Static Ethernet IP (Direct OTG / No DHCP)</string>
+    <string name="setting_auto_static_ip_desc">Automatically assign a /24 static IP on eth0 matching the target device subnet</string>
+    <string name="rule_endpoint_hint">Connect via: %1$s</string>
+    <string name="action_test_target">Test Target</string>
+    <string name="msg_target_reachable">Target %1$s:%2$d accepts a TCP connection</string>
+    <string name="msg_target_unreachable">TCP connection to %1$s:%2$d did not succeed</string>
+    <string name="preset_section_label">Service presets — all addresses and ports are editable:</string>
+    <string name="preset_rtsp">RTSP (8554 ➔ 554)</string>
+    <string name="preset_http">HTTP Web (8080 ➔ 80)</string>
+    <string name="preset_https">HTTPS (8443 ➔ 443)</string>
+    <string name="preset_ssh">SSH (2222 ➔ 22)</string>
+    <string name="preset_dns">DNS / UDP (1053 ➔ 53)</string>
+    <string name="preset_modbus">Modbus TCP (1502 ➔ 502)</string>
+    <string name="msg_settings_saved">Settings updated</string>
+    <string name="msg_wg_saved">WireGuard configuration saved</string>
+    <string name="msg_wg_invalid">Invalid WireGuard configuration</string>
+    <string name="msg_vpn_permission_denied">VPN permission denied by user</string>
+    <string name="generic_bridge_description">Forward TCP and UDP for routers, computers, controllers, sensors and other Ethernet devices. The bridge does not require a device username or password; applications communicate directly using their own protocols. Full IP routing requires root; local discovery broadcasts are not forwarded by port rules.</string>
+    <string name="bridge_waiting_ethernet">Waiting for an Ethernet adapter. Ethernet rules will bind when the link returns.</string>
+    <string name="section_ethernet_address">Ethernet network addressing</string>
+    <string name="address_mode_system">Android / DHCP</string>
+    <string name="address_mode_automatic">Automatic local</string>
+    <string name="address_mode_manual">Manual local</string>
+    <string name="address_system_hint">Use the current Android Ethernet configuration, including its DHCP or static address, gateway and DNS. Change those in system network settings.</string>
+    <string name="address_automatic_hint">Keep any assigned address. Only when IPv4 is missing, create a local /24 subnet using the device address below or the first enabled Ethernet rule.</string>
+    <string name="address_manual_hint">Create a local cable subnet without changing the Wi-Fi or cellular upstream. Phone and device addresses must differ and belong to the same subnet.</string>
+    <string name="field_ethernet_peer">Device IPv4 (optional in automatic mode)</string>
+    <string name="field_ethernet_local">Phone Ethernet IPv4</string>
+    <string name="field_ethernet_prefix">Subnet prefix length (1–30)</string>
+    <string name="msg_static_profile_invalid">Enter two different host addresses in the same subnet and a valid prefix. Network and broadcast addresses cannot be used as hosts.</string>
+    <string name="action_save_network_profile">Save and apply network profile</string>
+    <string name="action_system_network_settings">Open Android network settings</string>
+    <string name="action_edit_rule">Edit</string>
+    <string name="action_save_rule">Save rule changes</string>
+    <string name="msg_udp_test_hint">UDP has no connection handshake. Verify it with the service client and actual reply traffic; a TCP probe cannot verify a UDP service.</string>
+    <string name="log_rule_invalid">Rule [%1$s] has an invalid address or port and was not started.</string>
+    <string name="log_rule_waiting_ethernet">Rule [%1$s] is waiting for Ethernet.</string>
+    <string name="log_udp_error">UDP rule [%1$s]: %2$s</string>
+    <string name="field_enable_userspace_proxy">Non-Root Direct Subnet Gateway (SOCKS5 / HTTP / Auto-PAC)</string>
+    <string name="field_enable_userspace_proxy_desc">Allows remote WireGuard or LAN devices to open Ethernet IPs (e.g. http://192.168.1.64) directly without Root via built-in SOCKS5/HTTP proxy and Auto-PAC.</string>
+    <string name="field_userspace_proxy_allow_all">Allow All Devices on Ethernet Subnet</string>
+    <string name="field_userspace_proxy_allow_all_desc">Permits WireGuard peers to reach any IP and port on the Ethernet LAN (disable to restrict to active rule IPs only).</string>
+    <string name="field_userspace_proxy_port">Gateway Proxy Port</string>
+    <string name="userspace_proxy_status_active">Active on port :%1$d (SOCKS5 + HTTP + PAC)</string>
+    <string name="userspace_proxy_status_inactive">Inactive</string>
+    <string name="userspace_proxy_pac_hint">Auto-PAC URL (enter in browser/OS proxy to open http://%3$s directly): http://%1$s:%2$d/proxy.pac</string>
+    <string name="userspace_proxy_socks_hint">Universal SOCKS5 / HTTP Proxy (for all ports &amp; RTSP): %1$s:%2$d</string>
+    <string name="userspace_proxy_direct_hint">Direct URL Prefix (zero proxy setup): http://%1$s:%2$d/ip/%3$s/</string>
+    <string name="log_userspace_proxy_started">[GATEWAY] Non-Root Direct Gateway listening on :%1$d (SOCKS5 / HTTP / Auto-PAC -> eth0)</string>
+    <string name="log_userspace_proxy_failed">[GATEWAY] Failed to bind Non-Root Direct Gateway on :%1$d (%2$s)</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_edit_wg_config">Edit / Import Config</string>
+    <string name="vpn_config_configured">Profile configured (%1$d chars)</string>
+    <string name="vpn_config_empty">No WireGuard profile configured yet</string>
+    <string name="action_edit_address_profile">Edit Address Profile</string>
+    <string name="log_watchdog_recovered_ip">[WATCHDOG] Auto-recovered Ethernet IPv4: %1$s</string>
+    <string name="log_watchdog_restarting_rules">[WATCHDOG] Rebinding waiting Ethernet forwarding rules…</string>
+    <string name="action_scan_ethernet_devices">Scan Ethernet LAN Devices</string>
+    <string name="scan_sheet_title">Ethernet LAN Device Scanner (/24)</string>
+    <string name="scan_sheet_subtitle">Probing subnet for cameras, RTSP streams, web interfaces, and SSH controllers…</string>
+    <string name="scan_in_progress">Scanning Ethernet subnet… please wait (5–6s)</string>
+    <string name="scan_empty_result">No active TCP services found on the current Ethernet /24 subnet.</string>
+    <string name="scan_device_ports_format">Open Ports: %1$s</string>
+    <string name="action_apply_discovered_device">Auto-Configure Rules</string>
+    <string name="action_rescan">Rescan Subnet</string>
+    <string name="msg_device_rules_applied">Configured forwarding rules &amp; subnet profile for %1$s</string>
+    <string name="action_copy">Copy</string>
+    <string name="msg_copied_clipboard">Copied to clipboard</string>
+    <string name="setting_connection_watchdog">Connection Watchdog (Auto-Heal Link &amp; Sockets)</string>
+    <string name="setting_connection_watchdog_desc">Periodically verify eth0 IPv4 and rebind waiting forwarding rules if interrupted</string>
+    <string name="action_backup_restore_json">Export / Import Full Profile (JSON)</string>
+    <string name="backup_sheet_title">Backup &amp; Restore Bridge Profile (JSON)</string>
+    <string name="backup_sheet_desc">Copy this JSON to back up all rules, addressing, and settings, or paste a JSON profile below to restore.</string>
+    <string name="action_copy_json">Copy JSON</string>
+    <string name="action_import_json">Restore Profile</string>
+    <string name="msg_json_imported">Bridge profile restored successfully</string>
+    <string name="msg_json_invalid">Invalid JSON profile format</string>
+</resources>
